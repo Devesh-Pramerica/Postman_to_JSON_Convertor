@@ -1,0 +1,846 @@
+{
+	"info": {
+		"_postman_id": "74355e2c-30f9-45b7-95f2-eaf7efddb7f0",
+		"name": "Agent advisory portal",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "48897504"
+	},
+	"item": [
+		{
+			"name": "Agent login",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"username\": \"70004772\",\r\n    \"password\": \"$/^=64fed003b076648a58f7a45fA\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://apidev.pramericalife.in/agent/api/login/agent",
+					"protocol": "https",
+					"host": [
+						"apidev",
+						"pramericalife",
+						"in"
+					],
+					"path": [
+						"agent",
+						"api",
+						"login",
+						"agent"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get active policy",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJVMkZzZEdWa1gxK2l2TDlnOXY1QTQ2REtLUmNQRkF0cTBlZkdqZVNsT3NCYWpaako1cHo2b0RuMDVhcmk1MEZ0IiwiZmlyc3ROYW1lIjoiVTJGc2RHVmtYMStSL0dncTlCYTRubWdEbzBkNzkyNXNEbS9RZFZTejd5WT0iLCJsYXN0TmFtZSI6IlUyRnNkR1ZrWDErU1B5d0lSU2JIcjJKSFJPWDgzV1FybDhZYmx4NEg1MFU9IiwidXBkYXRlZEF0IjoiVTJGc2RHVmtYMS9QdmRqMExQb3lkcGo5a3lYdDZiZXFOWktTUmE0TWVDUW5Pc2lWY2poMmVuZlE0bHo0QlQ5ZCIsImFnZW50Q29kZSI6IjcwMDA0NzcyIiwiaXNQYXNzd29yZENoYW5nZWQiOnRydWUsImlhdCI6MTc2MTg5NjU5MSwiZXhwIjoxNzYxOTAzNzkxfQ.OTyAoMh8ikkALXg7MTlzR65MN04R-zHK__MDuqp22QnY90G5TTDRedd5YrV6GI_0D4CZiiz5E_EsBQCGmpEY_-b2w3xk0M0h_ECe7H1L3nzU6pPTCoOGvg7BORsF4dL1OB539Llxm-DXtlTXTYtYPNanrka8Rhz6LRw5ydUQn1fnHZpBfKkulXKVWIXGIH8cz5lsryuwzUynLqUCN0BqNdjG5NEYCfc487HheywxcNM-iFXZ-2SuzUrnNxjKNulYVuuhzv0v9tC3f_MQXf9k6tfif1Ra8lNmkLU3UBx8eBxv64MGqspXTLE26Y94IrpCry4Dr0xDZhcYN34EsERpYn5pwsPYlVO_gDwbFnKu40PIxq6I1404o2n0caddowKFYPdH9arKUkJ3UZygphUXTWiXdZCQkUcK1i1AdvLEwylLSBILex14UW-SJ5H-pb-tP_d_bCvcz2RC0hhyzvc4vYaZZx7dZHZzoQVp8UQYmU1Xmvhk6yb15VwgH3bIjPnFtgeUOUeNtZAOSmarxNsZF2egnCbwc7yR8E6Zdu0QC1RY7xyM6Oll9gRafJKCcOhiKsAEPpCSNarti-_ieT9b1F_cp9-qOCMLo5CBXIsTijZNJOvxJ-dN5iOq3b5Znh5JNFcXlBFdZHUaJ_TTViyZ0AYBPTMeBorzDl_1n-6Ob_A",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "https://apidev.pramericalife.in/agent/api/alerts/getActivePolicyCount/",
+					"protocol": "https",
+					"host": [
+						"apidev",
+						"pramericalife",
+						"in"
+					],
+					"path": [
+						"agent",
+						"api",
+						"alerts",
+						"getActivePolicyCount",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Doblist",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJVMkZzZEdWa1gxK2l2TDlnOXY1QTQ2REtLUmNQRkF0cTBlZkdqZVNsT3NCYWpaako1cHo2b0RuMDVhcmk1MEZ0IiwiZmlyc3ROYW1lIjoiVTJGc2RHVmtYMStSL0dncTlCYTRubWdEbzBkNzkyNXNEbS9RZFZTejd5WT0iLCJsYXN0TmFtZSI6IlUyRnNkR1ZrWDErU1B5d0lSU2JIcjJKSFJPWDgzV1FybDhZYmx4NEg1MFU9IiwidXBkYXRlZEF0IjoiVTJGc2RHVmtYMS9QdmRqMExQb3lkcGo5a3lYdDZiZXFOWktTUmE0TWVDUW5Pc2lWY2poMmVuZlE0bHo0QlQ5ZCIsImFnZW50Q29kZSI6IjcwMDA0NzcyIiwiaXNQYXNzd29yZENoYW5nZWQiOnRydWUsImlhdCI6MTc2MTg5NjU5MSwiZXhwIjoxNzYxOTAzNzkxfQ.OTyAoMh8ikkALXg7MTlzR65MN04R-zHK__MDuqp22QnY90G5TTDRedd5YrV6GI_0D4CZiiz5E_EsBQCGmpEY_-b2w3xk0M0h_ECe7H1L3nzU6pPTCoOGvg7BORsF4dL1OB539Llxm-DXtlTXTYtYPNanrka8Rhz6LRw5ydUQn1fnHZpBfKkulXKVWIXGIH8cz5lsryuwzUynLqUCN0BqNdjG5NEYCfc487HheywxcNM-iFXZ-2SuzUrnNxjKNulYVuuhzv0v9tC3f_MQXf9k6tfif1Ra8lNmkLU3UBx8eBxv64MGqspXTLE26Y94IrpCry4Dr0xDZhcYN34EsERpYn5pwsPYlVO_gDwbFnKu40PIxq6I1404o2n0caddowKFYPdH9arKUkJ3UZygphUXTWiXdZCQkUcK1i1AdvLEwylLSBILex14UW-SJ5H-pb-tP_d_bCvcz2RC0hhyzvc4vYaZZx7dZHZzoQVp8UQYmU1Xmvhk6yb15VwgH3bIjPnFtgeUOUeNtZAOSmarxNsZF2egnCbwc7yR8E6Zdu0QC1RY7xyM6Oll9gRafJKCcOhiKsAEPpCSNarti-_ieT9b1F_cp9-qOCMLo5CBXIsTijZNJOvxJ-dN5iOq3b5Znh5JNFcXlBFdZHUaJ_TTViyZ0AYBPTMeBorzDl_1n-6Ob_A",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "https://apidev.pramericalife.in/agent/api/alerts/doblist/",
+					"protocol": "https",
+					"host": [
+						"apidev",
+						"pramericalife",
+						"in"
+					],
+					"path": [
+						"agent",
+						"api",
+						"alerts",
+						"doblist",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get actionable count",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJVMkZzZEdWa1gxK2l2TDlnOXY1QTQ2REtLUmNQRkF0cTBlZkdqZVNsT3NCYWpaako1cHo2b0RuMDVhcmk1MEZ0IiwiZmlyc3ROYW1lIjoiVTJGc2RHVmtYMStSL0dncTlCYTRubWdEbzBkNzkyNXNEbS9RZFZTejd5WT0iLCJsYXN0TmFtZSI6IlUyRnNkR1ZrWDErU1B5d0lSU2JIcjJKSFJPWDgzV1FybDhZYmx4NEg1MFU9IiwidXBkYXRlZEF0IjoiVTJGc2RHVmtYMS9QdmRqMExQb3lkcGo5a3lYdDZiZXFOWktTUmE0TWVDUW5Pc2lWY2poMmVuZlE0bHo0QlQ5ZCIsImFnZW50Q29kZSI6IjcwMDA0NzcyIiwiaXNQYXNzd29yZENoYW5nZWQiOnRydWUsImlhdCI6MTc2MTg5NjU5MSwiZXhwIjoxNzYxOTAzNzkxfQ.OTyAoMh8ikkALXg7MTlzR65MN04R-zHK__MDuqp22QnY90G5TTDRedd5YrV6GI_0D4CZiiz5E_EsBQCGmpEY_-b2w3xk0M0h_ECe7H1L3nzU6pPTCoOGvg7BORsF4dL1OB539Llxm-DXtlTXTYtYPNanrka8Rhz6LRw5ydUQn1fnHZpBfKkulXKVWIXGIH8cz5lsryuwzUynLqUCN0BqNdjG5NEYCfc487HheywxcNM-iFXZ-2SuzUrnNxjKNulYVuuhzv0v9tC3f_MQXf9k6tfif1Ra8lNmkLU3UBx8eBxv64MGqspXTLE26Y94IrpCry4Dr0xDZhcYN34EsERpYn5pwsPYlVO_gDwbFnKu40PIxq6I1404o2n0caddowKFYPdH9arKUkJ3UZygphUXTWiXdZCQkUcK1i1AdvLEwylLSBILex14UW-SJ5H-pb-tP_d_bCvcz2RC0hhyzvc4vYaZZx7dZHZzoQVp8UQYmU1Xmvhk6yb15VwgH3bIjPnFtgeUOUeNtZAOSmarxNsZF2egnCbwc7yR8E6Zdu0QC1RY7xyM6Oll9gRafJKCcOhiKsAEPpCSNarti-_ieT9b1F_cp9-qOCMLo5CBXIsTijZNJOvxJ-dN5iOq3b5Znh5JNFcXlBFdZHUaJ_TTViyZ0AYBPTMeBorzDl_1n-6Ob_A",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "https://apidev.pramericalife.in/agent/api/alerts/get-actionable-count/",
+					"protocol": "https",
+					"host": [
+						"apidev",
+						"pramericalife",
+						"in"
+					],
+					"path": [
+						"agent",
+						"api",
+						"alerts",
+						"get-actionable-count",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Agent commission financialyear wise",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJVMkZzZEdWa1gxK2l2TDlnOXY1QTQ2REtLUmNQRkF0cTBlZkdqZVNsT3NCYWpaako1cHo2b0RuMDVhcmk1MEZ0IiwiZmlyc3ROYW1lIjoiVTJGc2RHVmtYMStSL0dncTlCYTRubWdEbzBkNzkyNXNEbS9RZFZTejd5WT0iLCJsYXN0TmFtZSI6IlUyRnNkR1ZrWDErU1B5d0lSU2JIcjJKSFJPWDgzV1FybDhZYmx4NEg1MFU9IiwidXBkYXRlZEF0IjoiVTJGc2RHVmtYMS9QdmRqMExQb3lkcGo5a3lYdDZiZXFOWktTUmE0TWVDUW5Pc2lWY2poMmVuZlE0bHo0QlQ5ZCIsImFnZW50Q29kZSI6IjcwMDA0NzcyIiwiaXNQYXNzd29yZENoYW5nZWQiOnRydWUsImlhdCI6MTc2MTg5NjU5MSwiZXhwIjoxNzYxOTAzNzkxfQ.OTyAoMh8ikkALXg7MTlzR65MN04R-zHK__MDuqp22QnY90G5TTDRedd5YrV6GI_0D4CZiiz5E_EsBQCGmpEY_-b2w3xk0M0h_ECe7H1L3nzU6pPTCoOGvg7BORsF4dL1OB539Llxm-DXtlTXTYtYPNanrka8Rhz6LRw5ydUQn1fnHZpBfKkulXKVWIXGIH8cz5lsryuwzUynLqUCN0BqNdjG5NEYCfc487HheywxcNM-iFXZ-2SuzUrnNxjKNulYVuuhzv0v9tC3f_MQXf9k6tfif1Ra8lNmkLU3UBx8eBxv64MGqspXTLE26Y94IrpCry4Dr0xDZhcYN34EsERpYn5pwsPYlVO_gDwbFnKu40PIxq6I1404o2n0caddowKFYPdH9arKUkJ3UZygphUXTWiXdZCQkUcK1i1AdvLEwylLSBILex14UW-SJ5H-pb-tP_d_bCvcz2RC0hhyzvc4vYaZZx7dZHZzoQVp8UQYmU1Xmvhk6yb15VwgH3bIjPnFtgeUOUeNtZAOSmarxNsZF2egnCbwc7yR8E6Zdu0QC1RY7xyM6Oll9gRafJKCcOhiKsAEPpCSNarti-_ieT9b1F_cp9-qOCMLo5CBXIsTijZNJOvxJ-dN5iOq3b5Znh5JNFcXlBFdZHUaJ_TTViyZ0AYBPTMeBorzDl_1n-6Ob_A",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"financialYear\": \"2025-2026\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://apidev.pramericalife.in/agent/api/dashboard/agent-commission-financialyear-wise/",
+					"protocol": "https",
+					"host": [
+						"apidev",
+						"pramericalife",
+						"in"
+					],
+					"path": [
+						"agent",
+						"api",
+						"dashboard",
+						"agent-commission-financialyear-wise",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Current nav",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJVMkZzZEdWa1gxK2l2TDlnOXY1QTQ2REtLUmNQRkF0cTBlZkdqZVNsT3NCYWpaako1cHo2b0RuMDVhcmk1MEZ0IiwiZmlyc3ROYW1lIjoiVTJGc2RHVmtYMStSL0dncTlCYTRubWdEbzBkNzkyNXNEbS9RZFZTejd5WT0iLCJsYXN0TmFtZSI6IlUyRnNkR1ZrWDErU1B5d0lSU2JIcjJKSFJPWDgzV1FybDhZYmx4NEg1MFU9IiwidXBkYXRlZEF0IjoiVTJGc2RHVmtYMS9QdmRqMExQb3lkcGo5a3lYdDZiZXFOWktTUmE0TWVDUW5Pc2lWY2poMmVuZlE0bHo0QlQ5ZCIsImFnZW50Q29kZSI6IjcwMDA0NzcyIiwiaXNQYXNzd29yZENoYW5nZWQiOnRydWUsImlhdCI6MTc2MTg5NjU5MSwiZXhwIjoxNzYxOTAzNzkxfQ.OTyAoMh8ikkALXg7MTlzR65MN04R-zHK__MDuqp22QnY90G5TTDRedd5YrV6GI_0D4CZiiz5E_EsBQCGmpEY_-b2w3xk0M0h_ECe7H1L3nzU6pPTCoOGvg7BORsF4dL1OB539Llxm-DXtlTXTYtYPNanrka8Rhz6LRw5ydUQn1fnHZpBfKkulXKVWIXGIH8cz5lsryuwzUynLqUCN0BqNdjG5NEYCfc487HheywxcNM-iFXZ-2SuzUrnNxjKNulYVuuhzv0v9tC3f_MQXf9k6tfif1Ra8lNmkLU3UBx8eBxv64MGqspXTLE26Y94IrpCry4Dr0xDZhcYN34EsERpYn5pwsPYlVO_gDwbFnKu40PIxq6I1404o2n0caddowKFYPdH9arKUkJ3UZygphUXTWiXdZCQkUcK1i1AdvLEwylLSBILex14UW-SJ5H-pb-tP_d_bCvcz2RC0hhyzvc4vYaZZx7dZHZzoQVp8UQYmU1Xmvhk6yb15VwgH3bIjPnFtgeUOUeNtZAOSmarxNsZF2egnCbwc7yR8E6Zdu0QC1RY7xyM6Oll9gRafJKCcOhiKsAEPpCSNarti-_ieT9b1F_cp9-qOCMLo5CBXIsTijZNJOvxJ-dN5iOq3b5Znh5JNFcXlBFdZHUaJ_TTViyZ0AYBPTMeBorzDl_1n-6Ob_A",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://apidev.pramericalife.in/agent/api/policy-detail/current-nav",
+					"protocol": "https",
+					"host": [
+						"apidev",
+						"pramericalife",
+						"in"
+					],
+					"path": [
+						"agent",
+						"api",
+						"policy-detail",
+						"current-nav"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Policy detail",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJVMkZzZEdWa1gxK2l2TDlnOXY1QTQ2REtLUmNQRkF0cTBlZkdqZVNsT3NCYWpaako1cHo2b0RuMDVhcmk1MEZ0IiwiZmlyc3ROYW1lIjoiVTJGc2RHVmtYMStSL0dncTlCYTRubWdEbzBkNzkyNXNEbS9RZFZTejd5WT0iLCJsYXN0TmFtZSI6IlUyRnNkR1ZrWDErU1B5d0lSU2JIcjJKSFJPWDgzV1FybDhZYmx4NEg1MFU9IiwidXBkYXRlZEF0IjoiVTJGc2RHVmtYMS9QdmRqMExQb3lkcGo5a3lYdDZiZXFOWktTUmE0TWVDUW5Pc2lWY2poMmVuZlE0bHo0QlQ5ZCIsImFnZW50Q29kZSI6IjcwMDA0NzcyIiwiaXNQYXNzd29yZENoYW5nZWQiOnRydWUsImlhdCI6MTc2MTg5NjU5MSwiZXhwIjoxNzYxOTAzNzkxfQ.OTyAoMh8ikkALXg7MTlzR65MN04R-zHK__MDuqp22QnY90G5TTDRedd5YrV6GI_0D4CZiiz5E_EsBQCGmpEY_-b2w3xk0M0h_ECe7H1L3nzU6pPTCoOGvg7BORsF4dL1OB539Llxm-DXtlTXTYtYPNanrka8Rhz6LRw5ydUQn1fnHZpBfKkulXKVWIXGIH8cz5lsryuwzUynLqUCN0BqNdjG5NEYCfc487HheywxcNM-iFXZ-2SuzUrnNxjKNulYVuuhzv0v9tC3f_MQXf9k6tfif1Ra8lNmkLU3UBx8eBxv64MGqspXTLE26Y94IrpCry4Dr0xDZhcYN34EsERpYn5pwsPYlVO_gDwbFnKu40PIxq6I1404o2n0caddowKFYPdH9arKUkJ3UZygphUXTWiXdZCQkUcK1i1AdvLEwylLSBILex14UW-SJ5H-pb-tP_d_bCvcz2RC0hhyzvc4vYaZZx7dZHZzoQVp8UQYmU1Xmvhk6yb15VwgH3bIjPnFtgeUOUeNtZAOSmarxNsZF2egnCbwc7yR8E6Zdu0QC1RY7xyM6Oll9gRafJKCcOhiKsAEPpCSNarti-_ieT9b1F_cp9-qOCMLo5CBXIsTijZNJOvxJ-dN5iOq3b5Znh5JNFcXlBFdZHUaJ_TTViyZ0AYBPTMeBorzDl_1n-6Ob_A",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"agentId\": \"70004772\",\r\n    \"policyKey\": 1,\r\n    \"fromDate\": \"2000-01-01\",\r\n    \"toDate\": \"2026-10-31\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://apidev.pramericalife.in/agent/api/policy-detail/",
+					"protocol": "https",
+					"host": [
+						"apidev",
+						"pramericalife",
+						"in"
+					],
+					"path": [
+						"agent",
+						"api",
+						"policy-detail",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Policy Number",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJVMkZzZEdWa1gxK2l2TDlnOXY1QTQ2REtLUmNQRkF0cTBlZkdqZVNsT3NCYWpaako1cHo2b0RuMDVhcmk1MEZ0IiwiZmlyc3ROYW1lIjoiVTJGc2RHVmtYMStSL0dncTlCYTRubWdEbzBkNzkyNXNEbS9RZFZTejd5WT0iLCJsYXN0TmFtZSI6IlUyRnNkR1ZrWDErU1B5d0lSU2JIcjJKSFJPWDgzV1FybDhZYmx4NEg1MFU9IiwidXBkYXRlZEF0IjoiVTJGc2RHVmtYMS9QdmRqMExQb3lkcGo5a3lYdDZiZXFOWktTUmE0TWVDUW5Pc2lWY2poMmVuZlE0bHo0QlQ5ZCIsImFnZW50Q29kZSI6IjcwMDA0NzcyIiwiaXNQYXNzd29yZENoYW5nZWQiOnRydWUsImlhdCI6MTc2MTg5NjU5MSwiZXhwIjoxNzYxOTAzNzkxfQ.OTyAoMh8ikkALXg7MTlzR65MN04R-zHK__MDuqp22QnY90G5TTDRedd5YrV6GI_0D4CZiiz5E_EsBQCGmpEY_-b2w3xk0M0h_ECe7H1L3nzU6pPTCoOGvg7BORsF4dL1OB539Llxm-DXtlTXTYtYPNanrka8Rhz6LRw5ydUQn1fnHZpBfKkulXKVWIXGIH8cz5lsryuwzUynLqUCN0BqNdjG5NEYCfc487HheywxcNM-iFXZ-2SuzUrnNxjKNulYVuuhzv0v9tC3f_MQXf9k6tfif1Ra8lNmkLU3UBx8eBxv64MGqspXTLE26Y94IrpCry4Dr0xDZhcYN34EsERpYn5pwsPYlVO_gDwbFnKu40PIxq6I1404o2n0caddowKFYPdH9arKUkJ3UZygphUXTWiXdZCQkUcK1i1AdvLEwylLSBILex14UW-SJ5H-pb-tP_d_bCvcz2RC0hhyzvc4vYaZZx7dZHZzoQVp8UQYmU1Xmvhk6yb15VwgH3bIjPnFtgeUOUeNtZAOSmarxNsZF2egnCbwc7yR8E6Zdu0QC1RY7xyM6Oll9gRafJKCcOhiKsAEPpCSNarti-_ieT9b1F_cp9-qOCMLo5CBXIsTijZNJOvxJ-dN5iOq3b5Znh5JNFcXlBFdZHUaJ_TTViyZ0AYBPTMeBorzDl_1n-6Ob_A",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"agentId\": \"70004772\",\r\n    \"policyNumber\": \"00175143\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://apidev.pramericalife.in/agent/api/policy-detail/policyNumber/",
+					"protocol": "https",
+					"host": [
+						"apidev",
+						"pramericalife",
+						"in"
+					],
+					"path": [
+						"agent",
+						"api",
+						"policy-detail",
+						"policyNumber",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Grace policy",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJVMkZzZEdWa1gxK2l2TDlnOXY1QTQ2REtLUmNQRkF0cTBlZkdqZVNsT3NCYWpaako1cHo2b0RuMDVhcmk1MEZ0IiwiZmlyc3ROYW1lIjoiVTJGc2RHVmtYMStSL0dncTlCYTRubWdEbzBkNzkyNXNEbS9RZFZTejd5WT0iLCJsYXN0TmFtZSI6IlUyRnNkR1ZrWDErU1B5d0lSU2JIcjJKSFJPWDgzV1FybDhZYmx4NEg1MFU9IiwidXBkYXRlZEF0IjoiVTJGc2RHVmtYMS9QdmRqMExQb3lkcGo5a3lYdDZiZXFOWktTUmE0TWVDUW5Pc2lWY2poMmVuZlE0bHo0QlQ5ZCIsImFnZW50Q29kZSI6IjcwMDA0NzcyIiwiaXNQYXNzd29yZENoYW5nZWQiOnRydWUsImlhdCI6MTc2MTg5NjU5MSwiZXhwIjoxNzYxOTAzNzkxfQ.OTyAoMh8ikkALXg7MTlzR65MN04R-zHK__MDuqp22QnY90G5TTDRedd5YrV6GI_0D4CZiiz5E_EsBQCGmpEY_-b2w3xk0M0h_ECe7H1L3nzU6pPTCoOGvg7BORsF4dL1OB539Llxm-DXtlTXTYtYPNanrka8Rhz6LRw5ydUQn1fnHZpBfKkulXKVWIXGIH8cz5lsryuwzUynLqUCN0BqNdjG5NEYCfc487HheywxcNM-iFXZ-2SuzUrnNxjKNulYVuuhzv0v9tC3f_MQXf9k6tfif1Ra8lNmkLU3UBx8eBxv64MGqspXTLE26Y94IrpCry4Dr0xDZhcYN34EsERpYn5pwsPYlVO_gDwbFnKu40PIxq6I1404o2n0caddowKFYPdH9arKUkJ3UZygphUXTWiXdZCQkUcK1i1AdvLEwylLSBILex14UW-SJ5H-pb-tP_d_bCvcz2RC0hhyzvc4vYaZZx7dZHZzoQVp8UQYmU1Xmvhk6yb15VwgH3bIjPnFtgeUOUeNtZAOSmarxNsZF2egnCbwc7yR8E6Zdu0QC1RY7xyM6Oll9gRafJKCcOhiKsAEPpCSNarti-_ieT9b1F_cp9-qOCMLo5CBXIsTijZNJOvxJ-dN5iOq3b5Znh5JNFcXlBFdZHUaJ_TTViyZ0AYBPTMeBorzDl_1n-6Ob_A",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "https://apidev.pramericalife.in/agent/api/alerts/grace-policy-details",
+					"protocol": "https",
+					"host": [
+						"apidev",
+						"pramericalife",
+						"in"
+					],
+					"path": [
+						"agent",
+						"api",
+						"alerts",
+						"grace-policy-details"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Lapsed policy details",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJVMkZzZEdWa1gxK2l2TDlnOXY1QTQ2REtLUmNQRkF0cTBlZkdqZVNsT3NCYWpaako1cHo2b0RuMDVhcmk1MEZ0IiwiZmlyc3ROYW1lIjoiVTJGc2RHVmtYMStSL0dncTlCYTRubWdEbzBkNzkyNXNEbS9RZFZTejd5WT0iLCJsYXN0TmFtZSI6IlUyRnNkR1ZrWDErU1B5d0lSU2JIcjJKSFJPWDgzV1FybDhZYmx4NEg1MFU9IiwidXBkYXRlZEF0IjoiVTJGc2RHVmtYMS9QdmRqMExQb3lkcGo5a3lYdDZiZXFOWktTUmE0TWVDUW5Pc2lWY2poMmVuZlE0bHo0QlQ5ZCIsImFnZW50Q29kZSI6IjcwMDA0NzcyIiwiaXNQYXNzd29yZENoYW5nZWQiOnRydWUsImlhdCI6MTc2MTg5NjU5MSwiZXhwIjoxNzYxOTAzNzkxfQ.OTyAoMh8ikkALXg7MTlzR65MN04R-zHK__MDuqp22QnY90G5TTDRedd5YrV6GI_0D4CZiiz5E_EsBQCGmpEY_-b2w3xk0M0h_ECe7H1L3nzU6pPTCoOGvg7BORsF4dL1OB539Llxm-DXtlTXTYtYPNanrka8Rhz6LRw5ydUQn1fnHZpBfKkulXKVWIXGIH8cz5lsryuwzUynLqUCN0BqNdjG5NEYCfc487HheywxcNM-iFXZ-2SuzUrnNxjKNulYVuuhzv0v9tC3f_MQXf9k6tfif1Ra8lNmkLU3UBx8eBxv64MGqspXTLE26Y94IrpCry4Dr0xDZhcYN34EsERpYn5pwsPYlVO_gDwbFnKu40PIxq6I1404o2n0caddowKFYPdH9arKUkJ3UZygphUXTWiXdZCQkUcK1i1AdvLEwylLSBILex14UW-SJ5H-pb-tP_d_bCvcz2RC0hhyzvc4vYaZZx7dZHZzoQVp8UQYmU1Xmvhk6yb15VwgH3bIjPnFtgeUOUeNtZAOSmarxNsZF2egnCbwc7yR8E6Zdu0QC1RY7xyM6Oll9gRafJKCcOhiKsAEPpCSNarti-_ieT9b1F_cp9-qOCMLo5CBXIsTijZNJOvxJ-dN5iOq3b5Znh5JNFcXlBFdZHUaJ_TTViyZ0AYBPTMeBorzDl_1n-6Ob_A",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "https://apidev.pramericalife.in/agent/api/alerts/lapsed-policy-details",
+					"protocol": "https",
+					"host": [
+						"apidev",
+						"pramericalife",
+						"in"
+					],
+					"path": [
+						"agent",
+						"api",
+						"alerts",
+						"lapsed-policy-details"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Upcoming renewals details",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJVMkZzZEdWa1gxK2l2TDlnOXY1QTQ2REtLUmNQRkF0cTBlZkdqZVNsT3NCYWpaako1cHo2b0RuMDVhcmk1MEZ0IiwiZmlyc3ROYW1lIjoiVTJGc2RHVmtYMStSL0dncTlCYTRubWdEbzBkNzkyNXNEbS9RZFZTejd5WT0iLCJsYXN0TmFtZSI6IlUyRnNkR1ZrWDErU1B5d0lSU2JIcjJKSFJPWDgzV1FybDhZYmx4NEg1MFU9IiwidXBkYXRlZEF0IjoiVTJGc2RHVmtYMS9QdmRqMExQb3lkcGo5a3lYdDZiZXFOWktTUmE0TWVDUW5Pc2lWY2poMmVuZlE0bHo0QlQ5ZCIsImFnZW50Q29kZSI6IjcwMDA0NzcyIiwiaXNQYXNzd29yZENoYW5nZWQiOnRydWUsImlhdCI6MTc2MTg5NjU5MSwiZXhwIjoxNzYxOTAzNzkxfQ.OTyAoMh8ikkALXg7MTlzR65MN04R-zHK__MDuqp22QnY90G5TTDRedd5YrV6GI_0D4CZiiz5E_EsBQCGmpEY_-b2w3xk0M0h_ECe7H1L3nzU6pPTCoOGvg7BORsF4dL1OB539Llxm-DXtlTXTYtYPNanrka8Rhz6LRw5ydUQn1fnHZpBfKkulXKVWIXGIH8cz5lsryuwzUynLqUCN0BqNdjG5NEYCfc487HheywxcNM-iFXZ-2SuzUrnNxjKNulYVuuhzv0v9tC3f_MQXf9k6tfif1Ra8lNmkLU3UBx8eBxv64MGqspXTLE26Y94IrpCry4Dr0xDZhcYN34EsERpYn5pwsPYlVO_gDwbFnKu40PIxq6I1404o2n0caddowKFYPdH9arKUkJ3UZygphUXTWiXdZCQkUcK1i1AdvLEwylLSBILex14UW-SJ5H-pb-tP_d_bCvcz2RC0hhyzvc4vYaZZx7dZHZzoQVp8UQYmU1Xmvhk6yb15VwgH3bIjPnFtgeUOUeNtZAOSmarxNsZF2egnCbwc7yR8E6Zdu0QC1RY7xyM6Oll9gRafJKCcOhiKsAEPpCSNarti-_ieT9b1F_cp9-qOCMLo5CBXIsTijZNJOvxJ-dN5iOq3b5Znh5JNFcXlBFdZHUaJ_TTViyZ0AYBPTMeBorzDl_1n-6Ob_A",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "https://apidev.pramericalife.in/agent/api/alerts/upcoming-renewals-details",
+					"protocol": "https",
+					"host": [
+						"apidev",
+						"pramericalife",
+						"in"
+					],
+					"path": [
+						"agent",
+						"api",
+						"alerts",
+						"upcoming-renewals-details"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Matured policy detail",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJVMkZzZEdWa1gxK2l2TDlnOXY1QTQ2REtLUmNQRkF0cTBlZkdqZVNsT3NCYWpaako1cHo2b0RuMDVhcmk1MEZ0IiwiZmlyc3ROYW1lIjoiVTJGc2RHVmtYMStSL0dncTlCYTRubWdEbzBkNzkyNXNEbS9RZFZTejd5WT0iLCJsYXN0TmFtZSI6IlUyRnNkR1ZrWDErU1B5d0lSU2JIcjJKSFJPWDgzV1FybDhZYmx4NEg1MFU9IiwidXBkYXRlZEF0IjoiVTJGc2RHVmtYMS9QdmRqMExQb3lkcGo5a3lYdDZiZXFOWktTUmE0TWVDUW5Pc2lWY2poMmVuZlE0bHo0QlQ5ZCIsImFnZW50Q29kZSI6IjcwMDA0NzcyIiwiaXNQYXNzd29yZENoYW5nZWQiOnRydWUsImlhdCI6MTc2MTg5NjU5MSwiZXhwIjoxNzYxOTAzNzkxfQ.OTyAoMh8ikkALXg7MTlzR65MN04R-zHK__MDuqp22QnY90G5TTDRedd5YrV6GI_0D4CZiiz5E_EsBQCGmpEY_-b2w3xk0M0h_ECe7H1L3nzU6pPTCoOGvg7BORsF4dL1OB539Llxm-DXtlTXTYtYPNanrka8Rhz6LRw5ydUQn1fnHZpBfKkulXKVWIXGIH8cz5lsryuwzUynLqUCN0BqNdjG5NEYCfc487HheywxcNM-iFXZ-2SuzUrnNxjKNulYVuuhzv0v9tC3f_MQXf9k6tfif1Ra8lNmkLU3UBx8eBxv64MGqspXTLE26Y94IrpCry4Dr0xDZhcYN34EsERpYn5pwsPYlVO_gDwbFnKu40PIxq6I1404o2n0caddowKFYPdH9arKUkJ3UZygphUXTWiXdZCQkUcK1i1AdvLEwylLSBILex14UW-SJ5H-pb-tP_d_bCvcz2RC0hhyzvc4vYaZZx7dZHZzoQVp8UQYmU1Xmvhk6yb15VwgH3bIjPnFtgeUOUeNtZAOSmarxNsZF2egnCbwc7yR8E6Zdu0QC1RY7xyM6Oll9gRafJKCcOhiKsAEPpCSNarti-_ieT9b1F_cp9-qOCMLo5CBXIsTijZNJOvxJ-dN5iOq3b5Znh5JNFcXlBFdZHUaJ_TTViyZ0AYBPTMeBorzDl_1n-6Ob_A",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "https://apidev.pramericalife.in/agent/api/alerts/matured-policy-detail",
+					"protocol": "https",
+					"host": [
+						"apidev",
+						"pramericalife",
+						"in"
+					],
+					"path": [
+						"agent",
+						"api",
+						"alerts",
+						"matured-policy-detail"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Active policy detail",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJVMkZzZEdWa1gxK2l2TDlnOXY1QTQ2REtLUmNQRkF0cTBlZkdqZVNsT3NCYWpaako1cHo2b0RuMDVhcmk1MEZ0IiwiZmlyc3ROYW1lIjoiVTJGc2RHVmtYMStSL0dncTlCYTRubWdEbzBkNzkyNXNEbS9RZFZTejd5WT0iLCJsYXN0TmFtZSI6IlUyRnNkR1ZrWDErU1B5d0lSU2JIcjJKSFJPWDgzV1FybDhZYmx4NEg1MFU9IiwidXBkYXRlZEF0IjoiVTJGc2RHVmtYMS9QdmRqMExQb3lkcGo5a3lYdDZiZXFOWktTUmE0TWVDUW5Pc2lWY2poMmVuZlE0bHo0QlQ5ZCIsImFnZW50Q29kZSI6IjcwMDA0NzcyIiwiaXNQYXNzd29yZENoYW5nZWQiOnRydWUsImlhdCI6MTc2MTg5NjU5MSwiZXhwIjoxNzYxOTAzNzkxfQ.OTyAoMh8ikkALXg7MTlzR65MN04R-zHK__MDuqp22QnY90G5TTDRedd5YrV6GI_0D4CZiiz5E_EsBQCGmpEY_-b2w3xk0M0h_ECe7H1L3nzU6pPTCoOGvg7BORsF4dL1OB539Llxm-DXtlTXTYtYPNanrka8Rhz6LRw5ydUQn1fnHZpBfKkulXKVWIXGIH8cz5lsryuwzUynLqUCN0BqNdjG5NEYCfc487HheywxcNM-iFXZ-2SuzUrnNxjKNulYVuuhzv0v9tC3f_MQXf9k6tfif1Ra8lNmkLU3UBx8eBxv64MGqspXTLE26Y94IrpCry4Dr0xDZhcYN34EsERpYn5pwsPYlVO_gDwbFnKu40PIxq6I1404o2n0caddowKFYPdH9arKUkJ3UZygphUXTWiXdZCQkUcK1i1AdvLEwylLSBILex14UW-SJ5H-pb-tP_d_bCvcz2RC0hhyzvc4vYaZZx7dZHZzoQVp8UQYmU1Xmvhk6yb15VwgH3bIjPnFtgeUOUeNtZAOSmarxNsZF2egnCbwc7yR8E6Zdu0QC1RY7xyM6Oll9gRafJKCcOhiKsAEPpCSNarti-_ieT9b1F_cp9-qOCMLo5CBXIsTijZNJOvxJ-dN5iOq3b5Znh5JNFcXlBFdZHUaJ_TTViyZ0AYBPTMeBorzDl_1n-6Ob_A",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"ecs\": \"yes\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://apidev.pramericalife.in/agent/api/alerts/active-policy-detail",
+					"protocol": "https",
+					"host": [
+						"apidev",
+						"pramericalife",
+						"in"
+					],
+					"path": [
+						"agent",
+						"api",
+						"alerts",
+						"active-policy-detail"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "ApplicationSTGdb-agent",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJVMkZzZEdWa1gxK2l2TDlnOXY1QTQ2REtLUmNQRkF0cTBlZkdqZVNsT3NCYWpaako1cHo2b0RuMDVhcmk1MEZ0IiwiZmlyc3ROYW1lIjoiVTJGc2RHVmtYMStSL0dncTlCYTRubWdEbzBkNzkyNXNEbS9RZFZTejd5WT0iLCJsYXN0TmFtZSI6IlUyRnNkR1ZrWDErU1B5d0lSU2JIcjJKSFJPWDgzV1FybDhZYmx4NEg1MFU9IiwidXBkYXRlZEF0IjoiVTJGc2RHVmtYMS9QdmRqMExQb3lkcGo5a3lYdDZiZXFOWktTUmE0TWVDUW5Pc2lWY2poMmVuZlE0bHo0QlQ5ZCIsImFnZW50Q29kZSI6IjcwMDA0NzcyIiwiaXNQYXNzd29yZENoYW5nZWQiOnRydWUsImlhdCI6MTc2MTg5NjU5MSwiZXhwIjoxNzYxOTAzNzkxfQ.OTyAoMh8ikkALXg7MTlzR65MN04R-zHK__MDuqp22QnY90G5TTDRedd5YrV6GI_0D4CZiiz5E_EsBQCGmpEY_-b2w3xk0M0h_ECe7H1L3nzU6pPTCoOGvg7BORsF4dL1OB539Llxm-DXtlTXTYtYPNanrka8Rhz6LRw5ydUQn1fnHZpBfKkulXKVWIXGIH8cz5lsryuwzUynLqUCN0BqNdjG5NEYCfc487HheywxcNM-iFXZ-2SuzUrnNxjKNulYVuuhzv0v9tC3f_MQXf9k6tfif1Ra8lNmkLU3UBx8eBxv64MGqspXTLE26Y94IrpCry4Dr0xDZhcYN34EsERpYn5pwsPYlVO_gDwbFnKu40PIxq6I1404o2n0caddowKFYPdH9arKUkJ3UZygphUXTWiXdZCQkUcK1i1AdvLEwylLSBILex14UW-SJ5H-pb-tP_d_bCvcz2RC0hhyzvc4vYaZZx7dZHZzoQVp8UQYmU1Xmvhk6yb15VwgH3bIjPnFtgeUOUeNtZAOSmarxNsZF2egnCbwc7yR8E6Zdu0QC1RY7xyM6Oll9gRafJKCcOhiKsAEPpCSNarti-_ieT9b1F_cp9-qOCMLo5CBXIsTijZNJOvxJ-dN5iOq3b5Znh5JNFcXlBFdZHUaJ_TTViyZ0AYBPTMeBorzDl_1n-6Ob_A",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://apidev.pramericalife.in/api/mandates/applicationSTGdb-agent",
+					"protocol": "https",
+					"host": [
+						"apidev",
+						"pramericalife",
+						"in"
+					],
+					"path": [
+						"api",
+						"mandates",
+						"applicationSTGdb-agent"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Generate link",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJVMkZzZEdWa1gxK2l2TDlnOXY1QTQ2REtLUmNQRkF0cTBlZkdqZVNsT3NCYWpaako1cHo2b0RuMDVhcmk1MEZ0IiwiZmlyc3ROYW1lIjoiVTJGc2RHVmtYMStSL0dncTlCYTRubWdEbzBkNzkyNXNEbS9RZFZTejd5WT0iLCJsYXN0TmFtZSI6IlUyRnNkR1ZrWDErU1B5d0lSU2JIcjJKSFJPWDgzV1FybDhZYmx4NEg1MFU9IiwidXBkYXRlZEF0IjoiVTJGc2RHVmtYMS9QdmRqMExQb3lkcGo5a3lYdDZiZXFOWktTUmE0TWVDUW5Pc2lWY2poMmVuZlE0bHo0QlQ5ZCIsImFnZW50Q29kZSI6IjcwMDA0NzcyIiwiaXNQYXNzd29yZENoYW5nZWQiOnRydWUsImlhdCI6MTc2MTg5NjU5MSwiZXhwIjoxNzYxOTAzNzkxfQ.OTyAoMh8ikkALXg7MTlzR65MN04R-zHK__MDuqp22QnY90G5TTDRedd5YrV6GI_0D4CZiiz5E_EsBQCGmpEY_-b2w3xk0M0h_ECe7H1L3nzU6pPTCoOGvg7BORsF4dL1OB539Llxm-DXtlTXTYtYPNanrka8Rhz6LRw5ydUQn1fnHZpBfKkulXKVWIXGIH8cz5lsryuwzUynLqUCN0BqNdjG5NEYCfc487HheywxcNM-iFXZ-2SuzUrnNxjKNulYVuuhzv0v9tC3f_MQXf9k6tfif1Ra8lNmkLU3UBx8eBxv64MGqspXTLE26Y94IrpCry4Dr0xDZhcYN34EsERpYn5pwsPYlVO_gDwbFnKu40PIxq6I1404o2n0caddowKFYPdH9arKUkJ3UZygphUXTWiXdZCQkUcK1i1AdvLEwylLSBILex14UW-SJ5H-pb-tP_d_bCvcz2RC0hhyzvc4vYaZZx7dZHZzoQVp8UQYmU1Xmvhk6yb15VwgH3bIjPnFtgeUOUeNtZAOSmarxNsZF2egnCbwc7yR8E6Zdu0QC1RY7xyM6Oll9gRafJKCcOhiKsAEPpCSNarti-_ieT9b1F_cp9-qOCMLo5CBXIsTijZNJOvxJ-dN5iOq3b5Znh5JNFcXlBFdZHUaJ_TTViyZ0AYBPTMeBorzDl_1n-6Ob_A",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"phone\": \"8700595059\",\r\n    \"email\": \"txreplaza2@gmail.com\",\r\n    \"name\": \"GAYATRI SINGH\",\r\n    \"applicationName\": \"Advisor\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://apidev.pramericalife.in/api/mandates/generate-link/AF005332771",
+					"protocol": "https",
+					"host": [
+						"apidev",
+						"pramericalife",
+						"in"
+					],
+					"path": [
+						"api",
+						"mandates",
+						"generate-link",
+						"AF005332771"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "GetStatusByRef",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJVMkZzZEdWa1gxK2l2TDlnOXY1QTQ2REtLUmNQRkF0cTBlZkdqZVNsT3NCYWpaako1cHo2b0RuMDVhcmk1MEZ0IiwiZmlyc3ROYW1lIjoiVTJGc2RHVmtYMStSL0dncTlCYTRubWdEbzBkNzkyNXNEbS9RZFZTejd5WT0iLCJsYXN0TmFtZSI6IlUyRnNkR1ZrWDErU1B5d0lSU2JIcjJKSFJPWDgzV1FybDhZYmx4NEg1MFU9IiwidXBkYXRlZEF0IjoiVTJGc2RHVmtYMS9QdmRqMExQb3lkcGo5a3lYdDZiZXFOWktTUmE0TWVDUW5Pc2lWY2poMmVuZlE0bHo0QlQ5ZCIsImFnZW50Q29kZSI6IjcwMDA0NzcyIiwiaXNQYXNzd29yZENoYW5nZWQiOnRydWUsImlhdCI6MTc2MTg5NjU5MSwiZXhwIjoxNzYxOTAzNzkxfQ.OTyAoMh8ikkALXg7MTlzR65MN04R-zHK__MDuqp22QnY90G5TTDRedd5YrV6GI_0D4CZiiz5E_EsBQCGmpEY_-b2w3xk0M0h_ECe7H1L3nzU6pPTCoOGvg7BORsF4dL1OB539Llxm-DXtlTXTYtYPNanrka8Rhz6LRw5ydUQn1fnHZpBfKkulXKVWIXGIH8cz5lsryuwzUynLqUCN0BqNdjG5NEYCfc487HheywxcNM-iFXZ-2SuzUrnNxjKNulYVuuhzv0v9tC3f_MQXf9k6tfif1Ra8lNmkLU3UBx8eBxv64MGqspXTLE26Y94IrpCry4Dr0xDZhcYN34EsERpYn5pwsPYlVO_gDwbFnKu40PIxq6I1404o2n0caddowKFYPdH9arKUkJ3UZygphUXTWiXdZCQkUcK1i1AdvLEwylLSBILex14UW-SJ5H-pb-tP_d_bCvcz2RC0hhyzvc4vYaZZx7dZHZzoQVp8UQYmU1Xmvhk6yb15VwgH3bIjPnFtgeUOUeNtZAOSmarxNsZF2egnCbwc7yR8E6Zdu0QC1RY7xyM6Oll9gRafJKCcOhiKsAEPpCSNarti-_ieT9b1F_cp9-qOCMLo5CBXIsTijZNJOvxJ-dN5iOq3b5Znh5JNFcXlBFdZHUaJ_TTViyZ0AYBPTMeBorzDl_1n-6Ob_A",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://apidev.pramericalife.in/agent/api/mandates/getStatusByRef/?app_number=AF005332771",
+					"protocol": "https",
+					"host": [
+						"apidev",
+						"pramericalife",
+						"in"
+					],
+					"path": [
+						"agent",
+						"api",
+						"mandates",
+						"getStatusByRef",
+						""
+					],
+					"query": [
+						{
+							"key": "app_number",
+							"value": "AF005332771"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Wip-detail",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"agentId\": \"70004772\",\r\n    \"policyKey\": 1,\r\n    \"fromDate\": \"2000-01-01\",\r\n    \"toDate\": \"2026-10-31\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://apidev.pramericalife.in/agent/api/wip-detail/",
+					"protocol": "https",
+					"host": [
+						"apidev",
+						"pramericalife",
+						"in"
+					],
+					"path": [
+						"agent",
+						"api",
+						"wip-detail",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Agent earning financialyear wise",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJVMkZzZEdWa1gxK3ZSMFJzUjZSRVJzRmdUU0NRRTJIbDI1K1VBQ0x6c2tTVWt6SnV6dWFWTU9EYk1COG5HRFVlIiwiZmlyc3ROYW1lIjoiVTJGc2RHVmtYMThybVRzK3pPa2M1c2xRWWt1eWpZR0creXJtTGI2YVpUbz0iLCJsYXN0TmFtZSI6IlUyRnNkR1ZrWDEvOFBrdmMxckFnS0JSbFVXckp1Z0JYcFZVMlVocnpObVU9IiwidXBkYXRlZEF0IjoiVTJGc2RHVmtYMTl3aFlZVFMzdndKWmZyVHVJTDE4dGlNY3BSR083RUdodmV6WWdpQnQ1WmpNV09sNXZkVFVmRSIsImFnZW50Q29kZSI6IjcwMDA0NzcyIiwiaXNQYXNzd29yZENoYW5nZWQiOnRydWUsImlhdCI6MTc2MTkwNDY2OSwiZXhwIjoxNzYxOTExODY5fQ.CKZ_AuRxJYilcdU7PERMcHp51qe9wBo4BB_zVSPboLXAc_5vQx9NXlEdAJrmYWkk63mhK5huUVYulf0NE6YdDqdWR94fDYyUsV7OmiNgKbl_nycg5S7gASkZcXu0A-0bqJ-h3Y69IshmH5EJr3W8s5amHkmGD2_wFvrULKXCo1_Kx_y-F8rXBw3D980kxMn5Ctb7ewtcKODjKTlSTXIhhCBEjPf4g7SUT_b3hpRGbWKeYYH5yypBXJLx69IrUYkSFsGFUj_GMrg-7DPOZYFz3pDNzwzc2styI_sZrq13Fl7wH0TZ1nH7UO2pLnG8U9n6OP-wkpd4RL3pzdbw9ekY6-X4LLsv4XJCqqstKXXVWNeeBBBr8cl1UKESNJHbyicCbAUczk5cXvkU80DNcO_-rwiAnPTuHWA5kQb7aU8BL37nlnslhNRtFUYHaabhsZmbJTEx7Njj3g2JMhyMnkpKDTAwJq-hTFE5VwAojXCtz8b7MCX5lWLOVxGWQcdwHphUQOcxiBc_FgyVVibh60WJnt4ynADsxPzmZMVq5I0yVRzWesPzJ2GpN5OMnr4FV24v2skTt7OyHTUO39YxhbM4Tjlt5LIKGgt9Eiytl2oYLkX1jJdrwmD1s5LoEOZAUttUMqhXcSYq87_CimciIWhM84qos0hyEeu-f0m1h2i5Q5U",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"financialYear\": \"2025-2026\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://apidev.pramericalife.in/agent/api/dashboard/agent-earning-financialyear-wise",
+					"protocol": "https",
+					"host": [
+						"apidev",
+						"pramericalife",
+						"in"
+					],
+					"path": [
+						"agent",
+						"api",
+						"dashboard",
+						"agent-earning-financialyear-wise"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "RewardData",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJVMkZzZEdWa1gxK3ZSMFJzUjZSRVJzRmdUU0NRRTJIbDI1K1VBQ0x6c2tTVWt6SnV6dWFWTU9EYk1COG5HRFVlIiwiZmlyc3ROYW1lIjoiVTJGc2RHVmtYMThybVRzK3pPa2M1c2xRWWt1eWpZR0creXJtTGI2YVpUbz0iLCJsYXN0TmFtZSI6IlUyRnNkR1ZrWDEvOFBrdmMxckFnS0JSbFVXckp1Z0JYcFZVMlVocnpObVU9IiwidXBkYXRlZEF0IjoiVTJGc2RHVmtYMTl3aFlZVFMzdndKWmZyVHVJTDE4dGlNY3BSR083RUdodmV6WWdpQnQ1WmpNV09sNXZkVFVmRSIsImFnZW50Q29kZSI6IjcwMDA0NzcyIiwiaXNQYXNzd29yZENoYW5nZWQiOnRydWUsImlhdCI6MTc2MTkwNDY2OSwiZXhwIjoxNzYxOTExODY5fQ.CKZ_AuRxJYilcdU7PERMcHp51qe9wBo4BB_zVSPboLXAc_5vQx9NXlEdAJrmYWkk63mhK5huUVYulf0NE6YdDqdWR94fDYyUsV7OmiNgKbl_nycg5S7gASkZcXu0A-0bqJ-h3Y69IshmH5EJr3W8s5amHkmGD2_wFvrULKXCo1_Kx_y-F8rXBw3D980kxMn5Ctb7ewtcKODjKTlSTXIhhCBEjPf4g7SUT_b3hpRGbWKeYYH5yypBXJLx69IrUYkSFsGFUj_GMrg-7DPOZYFz3pDNzwzc2styI_sZrq13Fl7wH0TZ1nH7UO2pLnG8U9n6OP-wkpd4RL3pzdbw9ekY6-X4LLsv4XJCqqstKXXVWNeeBBBr8cl1UKESNJHbyicCbAUczk5cXvkU80DNcO_-rwiAnPTuHWA5kQb7aU8BL37nlnslhNRtFUYHaabhsZmbJTEx7Njj3g2JMhyMnkpKDTAwJq-hTFE5VwAojXCtz8b7MCX5lWLOVxGWQcdwHphUQOcxiBc_FgyVVibh60WJnt4ynADsxPzmZMVq5I0yVRzWesPzJ2GpN5OMnr4FV24v2skTt7OyHTUO39YxhbM4Tjlt5LIKGgt9Eiytl2oYLkX1jJdrwmD1s5LoEOZAUttUMqhXcSYq87_CimciIWhM84qos0hyEeu-f0m1h2i5Q5U",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "https://apidev.pramericalife.in/agent/api/downloads/rewardData",
+					"protocol": "https",
+					"host": [
+						"apidev",
+						"pramericalife",
+						"in"
+					],
+					"path": [
+						"agent",
+						"api",
+						"downloads",
+						"rewardData"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Profile details",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJVMkZzZEdWa1gxK3ZSMFJzUjZSRVJzRmdUU0NRRTJIbDI1K1VBQ0x6c2tTVWt6SnV6dWFWTU9EYk1COG5HRFVlIiwiZmlyc3ROYW1lIjoiVTJGc2RHVmtYMThybVRzK3pPa2M1c2xRWWt1eWpZR0creXJtTGI2YVpUbz0iLCJsYXN0TmFtZSI6IlUyRnNkR1ZrWDEvOFBrdmMxckFnS0JSbFVXckp1Z0JYcFZVMlVocnpObVU9IiwidXBkYXRlZEF0IjoiVTJGc2RHVmtYMTl3aFlZVFMzdndKWmZyVHVJTDE4dGlNY3BSR083RUdodmV6WWdpQnQ1WmpNV09sNXZkVFVmRSIsImFnZW50Q29kZSI6IjcwMDA0NzcyIiwiaXNQYXNzd29yZENoYW5nZWQiOnRydWUsImlhdCI6MTc2MTkwNDY2OSwiZXhwIjoxNzYxOTExODY5fQ.CKZ_AuRxJYilcdU7PERMcHp51qe9wBo4BB_zVSPboLXAc_5vQx9NXlEdAJrmYWkk63mhK5huUVYulf0NE6YdDqdWR94fDYyUsV7OmiNgKbl_nycg5S7gASkZcXu0A-0bqJ-h3Y69IshmH5EJr3W8s5amHkmGD2_wFvrULKXCo1_Kx_y-F8rXBw3D980kxMn5Ctb7ewtcKODjKTlSTXIhhCBEjPf4g7SUT_b3hpRGbWKeYYH5yypBXJLx69IrUYkSFsGFUj_GMrg-7DPOZYFz3pDNzwzc2styI_sZrq13Fl7wH0TZ1nH7UO2pLnG8U9n6OP-wkpd4RL3pzdbw9ekY6-X4LLsv4XJCqqstKXXVWNeeBBBr8cl1UKESNJHbyicCbAUczk5cXvkU80DNcO_-rwiAnPTuHWA5kQb7aU8BL37nlnslhNRtFUYHaabhsZmbJTEx7Njj3g2JMhyMnkpKDTAwJq-hTFE5VwAojXCtz8b7MCX5lWLOVxGWQcdwHphUQOcxiBc_FgyVVibh60WJnt4ynADsxPzmZMVq5I0yVRzWesPzJ2GpN5OMnr4FV24v2skTt7OyHTUO39YxhbM4Tjlt5LIKGgt9Eiytl2oYLkX1jJdrwmD1s5LoEOZAUttUMqhXcSYq87_CimciIWhM84qos0hyEeu-f0m1h2i5Q5U",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"AGENT_CODE\": \"70004772\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://apidev.pramericalife.in/agent/api/profile/details/",
+					"protocol": "https",
+					"host": [
+						"apidev",
+						"pramericalife",
+						"in"
+					],
+					"path": [
+						"agent",
+						"api",
+						"profile",
+						"details",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Digital card status",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJVMkZzZEdWa1gxK3ZSMFJzUjZSRVJzRmdUU0NRRTJIbDI1K1VBQ0x6c2tTVWt6SnV6dWFWTU9EYk1COG5HRFVlIiwiZmlyc3ROYW1lIjoiVTJGc2RHVmtYMThybVRzK3pPa2M1c2xRWWt1eWpZR0creXJtTGI2YVpUbz0iLCJsYXN0TmFtZSI6IlUyRnNkR1ZrWDEvOFBrdmMxckFnS0JSbFVXckp1Z0JYcFZVMlVocnpObVU9IiwidXBkYXRlZEF0IjoiVTJGc2RHVmtYMTl3aFlZVFMzdndKWmZyVHVJTDE4dGlNY3BSR083RUdodmV6WWdpQnQ1WmpNV09sNXZkVFVmRSIsImFnZW50Q29kZSI6IjcwMDA0NzcyIiwiaXNQYXNzd29yZENoYW5nZWQiOnRydWUsImlhdCI6MTc2MTkwNDY2OSwiZXhwIjoxNzYxOTExODY5fQ.CKZ_AuRxJYilcdU7PERMcHp51qe9wBo4BB_zVSPboLXAc_5vQx9NXlEdAJrmYWkk63mhK5huUVYulf0NE6YdDqdWR94fDYyUsV7OmiNgKbl_nycg5S7gASkZcXu0A-0bqJ-h3Y69IshmH5EJr3W8s5amHkmGD2_wFvrULKXCo1_Kx_y-F8rXBw3D980kxMn5Ctb7ewtcKODjKTlSTXIhhCBEjPf4g7SUT_b3hpRGbWKeYYH5yypBXJLx69IrUYkSFsGFUj_GMrg-7DPOZYFz3pDNzwzc2styI_sZrq13Fl7wH0TZ1nH7UO2pLnG8U9n6OP-wkpd4RL3pzdbw9ekY6-X4LLsv4XJCqqstKXXVWNeeBBBr8cl1UKESNJHbyicCbAUczk5cXvkU80DNcO_-rwiAnPTuHWA5kQb7aU8BL37nlnslhNRtFUYHaabhsZmbJTEx7Njj3g2JMhyMnkpKDTAwJq-hTFE5VwAojXCtz8b7MCX5lWLOVxGWQcdwHphUQOcxiBc_FgyVVibh60WJnt4ynADsxPzmZMVq5I0yVRzWesPzJ2GpN5OMnr4FV24v2skTt7OyHTUO39YxhbM4Tjlt5LIKGgt9Eiytl2oYLkX1jJdrwmD1s5LoEOZAUttUMqhXcSYq87_CimciIWhM84qos0hyEeu-f0m1h2i5Q5U",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://apidev.pramericalife.in/api/digital-card/status/70004772",
+					"protocol": "https",
+					"host": [
+						"apidev",
+						"pramericalife",
+						"in"
+					],
+					"path": [
+						"api",
+						"digital-card",
+						"status",
+						"70004772"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Agent details new",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJVMkZzZEdWa1gxK3ZSMFJzUjZSRVJzRmdUU0NRRTJIbDI1K1VBQ0x6c2tTVWt6SnV6dWFWTU9EYk1COG5HRFVlIiwiZmlyc3ROYW1lIjoiVTJGc2RHVmtYMThybVRzK3pPa2M1c2xRWWt1eWpZR0creXJtTGI2YVpUbz0iLCJsYXN0TmFtZSI6IlUyRnNkR1ZrWDEvOFBrdmMxckFnS0JSbFVXckp1Z0JYcFZVMlVocnpObVU9IiwidXBkYXRlZEF0IjoiVTJGc2RHVmtYMTl3aFlZVFMzdndKWmZyVHVJTDE4dGlNY3BSR083RUdodmV6WWdpQnQ1WmpNV09sNXZkVFVmRSIsImFnZW50Q29kZSI6IjcwMDA0NzcyIiwiaXNQYXNzd29yZENoYW5nZWQiOnRydWUsImlhdCI6MTc2MTkwNDY2OSwiZXhwIjoxNzYxOTExODY5fQ.CKZ_AuRxJYilcdU7PERMcHp51qe9wBo4BB_zVSPboLXAc_5vQx9NXlEdAJrmYWkk63mhK5huUVYulf0NE6YdDqdWR94fDYyUsV7OmiNgKbl_nycg5S7gASkZcXu0A-0bqJ-h3Y69IshmH5EJr3W8s5amHkmGD2_wFvrULKXCo1_Kx_y-F8rXBw3D980kxMn5Ctb7ewtcKODjKTlSTXIhhCBEjPf4g7SUT_b3hpRGbWKeYYH5yypBXJLx69IrUYkSFsGFUj_GMrg-7DPOZYFz3pDNzwzc2styI_sZrq13Fl7wH0TZ1nH7UO2pLnG8U9n6OP-wkpd4RL3pzdbw9ekY6-X4LLsv4XJCqqstKXXVWNeeBBBr8cl1UKESNJHbyicCbAUczk5cXvkU80DNcO_-rwiAnPTuHWA5kQb7aU8BL37nlnslhNRtFUYHaabhsZmbJTEx7Njj3g2JMhyMnkpKDTAwJq-hTFE5VwAojXCtz8b7MCX5lWLOVxGWQcdwHphUQOcxiBc_FgyVVibh60WJnt4ynADsxPzmZMVq5I0yVRzWesPzJ2GpN5OMnr4FV24v2skTt7OyHTUO39YxhbM4Tjlt5LIKGgt9Eiytl2oYLkX1jJdrwmD1s5LoEOZAUttUMqhXcSYq87_CimciIWhM84qos0hyEeu-f0m1h2i5Q5U",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"agent_code\": \"70004772\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://apidev.pramericalife.in/api/auth/agent-details-new",
+					"protocol": "https",
+					"host": [
+						"apidev",
+						"pramericalife",
+						"in"
+					],
+					"path": [
+						"api",
+						"auth",
+						"agent-details-new"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Downloads quarterData",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJVMkZzZEdWa1gxK3ZSMFJzUjZSRVJzRmdUU0NRRTJIbDI1K1VBQ0x6c2tTVWt6SnV6dWFWTU9EYk1COG5HRFVlIiwiZmlyc3ROYW1lIjoiVTJGc2RHVmtYMThybVRzK3pPa2M1c2xRWWt1eWpZR0creXJtTGI2YVpUbz0iLCJsYXN0TmFtZSI6IlUyRnNkR1ZrWDEvOFBrdmMxckFnS0JSbFVXckp1Z0JYcFZVMlVocnpObVU9IiwidXBkYXRlZEF0IjoiVTJGc2RHVmtYMTl3aFlZVFMzdndKWmZyVHVJTDE4dGlNY3BSR083RUdodmV6WWdpQnQ1WmpNV09sNXZkVFVmRSIsImFnZW50Q29kZSI6IjcwMDA0NzcyIiwiaXNQYXNzd29yZENoYW5nZWQiOnRydWUsImlhdCI6MTc2MTkwNDY2OSwiZXhwIjoxNzYxOTExODY5fQ.CKZ_AuRxJYilcdU7PERMcHp51qe9wBo4BB_zVSPboLXAc_5vQx9NXlEdAJrmYWkk63mhK5huUVYulf0NE6YdDqdWR94fDYyUsV7OmiNgKbl_nycg5S7gASkZcXu0A-0bqJ-h3Y69IshmH5EJr3W8s5amHkmGD2_wFvrULKXCo1_Kx_y-F8rXBw3D980kxMn5Ctb7ewtcKODjKTlSTXIhhCBEjPf4g7SUT_b3hpRGbWKeYYH5yypBXJLx69IrUYkSFsGFUj_GMrg-7DPOZYFz3pDNzwzc2styI_sZrq13Fl7wH0TZ1nH7UO2pLnG8U9n6OP-wkpd4RL3pzdbw9ekY6-X4LLsv4XJCqqstKXXVWNeeBBBr8cl1UKESNJHbyicCbAUczk5cXvkU80DNcO_-rwiAnPTuHWA5kQb7aU8BL37nlnslhNRtFUYHaabhsZmbJTEx7Njj3g2JMhyMnkpKDTAwJq-hTFE5VwAojXCtz8b7MCX5lWLOVxGWQcdwHphUQOcxiBc_FgyVVibh60WJnt4ynADsxPzmZMVq5I0yVRzWesPzJ2GpN5OMnr4FV24v2skTt7OyHTUO39YxhbM4Tjlt5LIKGgt9Eiytl2oYLkX1jJdrwmD1s5LoEOZAUttUMqhXcSYq87_CimciIWhM84qos0hyEeu-f0m1h2i5Q5U",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "https://apidev.pramericalife.in/agent/api/downloads/quarterData",
+					"protocol": "https",
+					"host": [
+						"apidev",
+						"pramericalife",
+						"in"
+					],
+					"path": [
+						"agent",
+						"api",
+						"downloads",
+						"quarterData"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
